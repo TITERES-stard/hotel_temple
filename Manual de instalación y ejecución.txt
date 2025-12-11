@@ -1,0 +1,28 @@
+---------------Manual de Instalación y Ejecución-----------------
+
+
+1. Requisitos previos
+
+Tener un navegador moderno (Chrome, Firefox, Edge).
+
+2. Ejecución de la página web
+
+Abrir la carpeta codigo fuente/public.
+
+Hacer doble clic en el archivo index.html para abrirlo en el navegador.
+
+Navegar por la página normalmente.
+
+3. Acceso a la base de datos
+
+Abrir tu gestor de base de datos SQL.
+
+Importar el archivo de base de datos proporcionado (base_hotel.sql).
+
+Explorar las tablas y los datos según sea necesario.
+
+4. Notas adicionales
+
+Los estilos CSS están en assets/css/style.css.
+
+No hay conexión entre la página web y la base de datos; son elementos independientes.
